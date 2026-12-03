@@ -29,39 +29,39 @@ const ArrowDown = () => (
 const projects = [
   {
     number: "01",
-    title: "Nexo Finance",
+    title: "Producto & transformación",
     description:
-      "Una nueva forma de entender tus finanzas. Rediseño integral de una app bancaria centrada en la claridad, el control y la confianza.",
-    tags: ["UX Research", "Product Design", "Design System"],
-    metric: "−32%",
-    metricLabel: "tiempo por tarea",
+      "Diseño de experiencias digitales para apps híbridas, nativas, web responsive y PWA en Accenture, conectando objetivos de negocio y necesidades reales de usuario.",
+    tags: ["UX Research", "Product Design", "Transformación digital"],
+    metric: "End-to-end",
+    metricLabel: "de research a entrega",
     color: "from-[#c8dcf4] via-[#e4edf8] to-[#aac8e9]",
     accent: "#24558b",
-    type: "finance",
+    type: "product",
   },
   {
     number: "02",
-    title: "Marea Wellness",
+    title: "Design Systems & escala",
     description:
-      "Una experiencia de bienestar que se adapta al ritmo de cada persona, desde el primer contacto hasta la práctica diaria.",
-    tags: ["UX Strategy", "UI Design", "Prototyping"],
-    metric: "+48%",
-    metricLabel: "activación",
+      "Creación y crecimiento del departamento de diseño digital de ICP, implantando cultura UX, procesos colaborativos y sistemas de diseño sostenibles.",
+    tags: ["Design Systems", "UX Strategy", "Team Leadership"],
+    metric: "Global",
+    metricLabel: "alcance de negocio",
     color: "from-[#d5dcd4] via-[#edf0e8] to-[#b9c8ba]",
     accent: "#42614a",
-    type: "wellness",
+    type: "system",
   },
   {
     number: "03",
-    title: "Atlas Culture",
+    title: "UX/UI & IA aplicada",
     description:
-      "Plataforma editorial para descubrir cultura local a través de historias, lugares y una navegación que invita a explorar.",
-    tags: ["Art Direction", "UX/UI Design", "Interaction"],
-    metric: "2.4×",
-    metricLabel: "más exploración",
+      "Dirección académica y formación práctica en UX, UI, IxD, Customer Experience e inteligencia artificial aplicada a todo el proceso de diseño.",
+    tags: ["Inteligencia Artificial", "UX/UI", "Learning by doing"],
+    metric: "360º",
+    metricLabel: "visión del diseño",
     color: "from-[#d8d6e9] via-[#eeedf5] to-[#c0bddc]",
     accent: "#51497a",
-    type: "culture",
+    type: "ai",
   },
 ];
 
@@ -83,10 +83,10 @@ function ProjectVisual({ project }: { project: (typeof projects)[number] }) {
             </span>
             <span className="size-5 rounded-full bg-slate-200" />
           </div>
-          {project.type === "finance" && (
+          {project.type === "product" && (
             <div className="p-5">
-              <p className="text-[9px] text-slate-400">Balance disponible</p>
-              <p className="mt-1 text-2xl font-semibold tracking-tight text-slate-800">€ 12.840,60</p>
+              <p className="text-[9px] text-slate-400">Experiencia digital</p>
+              <p className="mt-1 text-2xl font-semibold tracking-tight text-slate-800">Research to product</p>
               <div className="mt-5 h-32 rounded-2xl bg-[#24558b] p-4 text-white">
                 <div className="flex justify-between text-[8px] opacity-70"><span>Este mes</span><span>•••</span></div>
                 <div className="mt-6 flex h-12 items-end gap-1.5">
@@ -101,23 +101,25 @@ function ProjectVisual({ project }: { project: (typeof projects)[number] }) {
               </div>
             </div>
           )}
-          {project.type === "wellness" && (
+          {project.type === "system" && (
             <div className="p-5 text-center">
-              <p className="mt-2 text-[9px] uppercase tracking-[0.2em] text-slate-400">Tu momento</p>
-              <p className="mt-2 text-xl font-medium text-slate-800">Respira y vuelve<br />al presente.</p>
+              <p className="mt-2 text-[9px] uppercase tracking-[0.2em] text-slate-400">Design system</p>
+              <p className="mt-2 text-xl font-medium text-slate-800">Diseñar una vez.<br />Escalar siempre.</p>
               <div className="mx-auto mt-6 flex aspect-square w-32 items-center justify-center rounded-full border border-[#91aa96] bg-[#dce6db]">
-                <div className="flex size-20 items-center justify-center rounded-full bg-[#6f9177] text-xs text-white shadow-lg shadow-green-900/15">10:00</div>
+                <div className="grid size-20 grid-cols-2 gap-1 rounded-2xl bg-[#6f9177] p-4 shadow-lg shadow-green-900/15">
+                  <span className="rounded bg-white/90" /><span className="rounded-full bg-white/70" /><span className="col-span-2 rounded bg-white/50" />
+                </div>
               </div>
-              <button className="mt-6 w-full rounded-full bg-[#42614a] py-3 text-[10px] text-white">Comenzar sesión</button>
+              <button className="mt-6 w-full rounded-full bg-[#42614a] py-3 text-[10px] text-white">Ver componentes</button>
             </div>
           )}
-          {project.type === "culture" && (
+          {project.type === "ai" && (
             <div className="p-4">
               <div className="h-40 rounded-xl bg-gradient-to-br from-[#635b8e] to-[#b5add1] p-4 text-white">
-                <p className="text-[8px] uppercase tracking-widest opacity-70">Historias locales</p>
-                <p className="mt-12 text-xl font-medium leading-tight">La ciudad que<br />no siempre vemos</p>
+                <p className="text-[8px] uppercase tracking-widest opacity-70">AI-assisted design</p>
+                <p className="mt-12 text-xl font-medium leading-tight">Investigar mejor.<br />Diseñar más lejos.</p>
               </div>
-              <p className="mt-5 text-[9px] font-semibold uppercase tracking-wider text-slate-400">Cerca de ti</p>
+              <p className="mt-5 text-[9px] font-semibold uppercase tracking-wider text-slate-400">Nuevos workflows</p>
               <div className="mt-3 flex gap-3">
                 <div className="h-24 flex-1 rounded-xl bg-[#d9d2c8]" />
                 <div className="h-24 flex-1 rounded-xl bg-[#ccd8df]" />
@@ -144,7 +146,7 @@ export default function App() {
     <main className="min-h-screen overflow-hidden bg-[#f6f8fb] text-[#152033]">
       <nav className="fixed inset-x-0 top-0 z-50 border-b border-slate-900/[0.06] bg-[#f6f8fb]/80 backdrop-blur-xl">
         <div className="mx-auto flex h-16 max-w-[1280px] items-center justify-between px-5 sm:px-8 lg:px-12">
-          <a href="#inicio" className="text-sm font-semibold tracking-tight">MG<span className="text-[#4a78a8]">.</span></a>
+          <a href="#inicio" className="text-sm font-semibold tracking-tight">OO<span className="text-[#4a78a8]">.</span></a>
           <div className="hidden items-center gap-8 text-[13px] text-slate-600 md:flex">
             <a className="transition-colors hover:text-slate-950" href="#sobre-mi">Sobre mí</a>
             <a className="transition-colors hover:text-slate-950" href="#proyectos">Proyectos</a>
@@ -180,11 +182,11 @@ export default function App() {
               <span className="size-2 rounded-full bg-[#68a0d7] shadow-[0_0_0_5px_rgba(104,160,215,.13)]" />
               Disponible para nuevos proyectos
             </div>
-            <h1 className="max-w-4xl text-[clamp(3.5rem,8vw,7.8rem)] font-semibold leading-[0.88] tracking-[-0.07em] text-[#172238]">
-              Diseño con<br /><span className="text-[#7c91aa]">sentido.</span>
+            <h1 className="max-w-4xl text-[clamp(3.5rem,7vw,7.2rem)] font-semibold leading-[0.88] tracking-[-0.07em] text-[#172238]">
+              Óscar Orosa<span className="text-[#7c91aa]">.</span><br /><span className="text-[#7c91aa]">Diseño con visión.</span>
             </h1>
             <p className="mt-8 max-w-xl text-lg leading-relaxed text-slate-500 sm:text-xl">
-              Soy Marina, UX/UI Designer. Transformo problemas complejos en experiencias digitales claras, humanas y memorables.
+              Lead UX/UI & Product Designer. Conecto estrategia, diseño, tecnología e IA para transformar problemas complejos en experiencias digitales útiles y escalables.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <a href="#proyectos" className="flex items-center gap-3 rounded-full bg-[#18243a] px-6 py-3.5 text-sm font-medium text-white transition hover:-translate-y-0.5 hover:bg-[#293b59]">
@@ -194,31 +196,18 @@ export default function App() {
             </div>
           </div>
           <div className="relative mx-auto w-full max-w-[520px]">
-            <div className="aspect-[1/1.08] overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-[#cdddf0] via-[#edf3f9] to-[#b4cce4] p-6 shadow-[0_35px_80px_rgba(49,79,116,.16)] sm:p-10">
-              <div className="relative h-full overflow-hidden rounded-[1.8rem] border border-white/80 bg-white/45 backdrop-blur-sm">
-                <div className="absolute left-[12%] top-[12%] w-[76%] rounded-3xl bg-white p-5 shadow-xl shadow-slate-500/10">
-                  <div className="flex items-center justify-between">
-                    <div className="h-2 w-20 rounded-full bg-slate-200" />
-                    <div className="size-7 rounded-full bg-[#dbe7f3]" />
-                  </div>
-                  <div className="mt-7 text-4xl font-semibold tracking-tight text-[#1b2c44]">Crear claridad.</div>
-                  <div className="mt-4 h-2 w-4/5 rounded-full bg-slate-100" />
-                  <div className="mt-2 h-2 w-3/5 rounded-full bg-slate-100" />
-                  <div className="mt-8 grid grid-cols-3 gap-2">
-                    <div className="h-20 rounded-xl bg-[#d9e7f4]" />
-                    <div className="h-20 rounded-xl bg-[#a9c5df]" />
-                    <div className="h-20 rounded-xl bg-[#6388ae]" />
-                  </div>
-                </div>
-                <div className="absolute -bottom-6 -right-5 h-44 w-56 rotate-[-5deg] rounded-3xl bg-[#223a5a] p-5 text-white shadow-2xl">
-                  <span className="text-[9px] uppercase tracking-[0.2em] text-white/50">Design principle 01</span>
-                  <p className="mt-6 text-xl leading-tight">Menos ruido.<br />Más intención.</p>
+            <div className="aspect-[1/1.08] overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-[#cdddf0] via-[#edf3f9] to-[#b4cce4] p-3 shadow-[0_35px_80px_rgba(49,79,116,.16)] sm:p-4">
+              <div className="relative h-full overflow-hidden rounded-[2rem] border border-white/80 bg-[#d6e2ee]">
+                <img src="/oscar-orosa.png" alt="Retrato profesional de Óscar Orosa" className="h-full w-full object-cover object-center" />
+                <div className="absolute inset-x-4 bottom-4 flex items-center justify-between rounded-2xl border border-white/30 bg-[#172238]/75 px-5 py-4 text-white backdrop-blur-md">
+                  <div><p className="text-[10px] uppercase tracking-[0.18em] text-white/60">Actualmente</p><p className="mt-1 text-sm font-medium">Head Teacher & Director UX/UI/IA</p></div>
+                  <span className="hidden rounded-full bg-white/10 px-3 py-1.5 text-xs sm:block">Neoland</span>
                 </div>
               </div>
             </div>
-            <div className="absolute -bottom-5 -left-3 rounded-2xl border border-white bg-white/85 px-5 py-4 shadow-xl shadow-slate-500/10 backdrop-blur-xl sm:-left-10">
-              <p className="text-2xl font-semibold tracking-tight">5+</p>
-              <p className="text-xs text-slate-500">años diseñando</p>
+            <div style={{ boxShadow: "none", backdropFilter: "none", width: "fit-content" }} className="absolute -bottom-5 -left-3 rounded-2xl border border-white bg-white/85 px-5 py-4 shadow-xl shadow-slate-500/10 backdrop-blur-xl sm:-left-10">
+              <p className="text-2xl font-semibold tracking-tight">15+</p>
+              <p className="text-xs text-slate-500">años de experiencia</p>
             </div>
           </div>
         </div>
@@ -229,17 +218,17 @@ export default function App() {
           <div className="grid gap-16 lg:grid-cols-[.75fr_1.25fr] lg:gap-24">
             <div>
               <p className="section-label text-[#91b6db]">01 — Sobre mí</p>
-              <h2 className="mt-6 text-4xl font-medium leading-tight tracking-[-0.04em] sm:text-5xl">Diseño para las personas, no para las pantallas.</h2>
+              <h2 className="mt-6 text-4xl font-medium leading-tight tracking-[-0.04em] sm:text-5xl">Estrategia, diseño y liderazgo para crear valor real.</h2>
             </div>
             <div>
               <p className="text-xl leading-relaxed text-slate-300 sm:text-2xl">
-                Me interesa entender el porqué antes de decidir el cómo. Combino investigación, estrategia y diseño visual para crear productos que resuelven necesidades reales.
+                Soy un profesional especializado en User Experience, User Interface, Customer Experience, Product Design e inteligencia artificial aplicada al research.
               </p>
               <p className="mt-6 max-w-2xl leading-relaxed text-slate-400">
-                Trabajo de principio a fin: desde escuchar a usuarios y ordenar hallazgos, hasta construir prototipos, sistemas visuales y acompañar al equipo durante el desarrollo.
+                Aporto una visión estratégica centrada en el usuario y el cliente, combinada con 15 años de gestión de proyectos, desarrollo de negocio y liderazgo de equipos multidisciplinares para impulsar la transformación digital.
               </p>
               <div className="mt-12 grid grid-cols-2 gap-x-8 gap-y-8 sm:grid-cols-3">
-                {["UX Research", "Product Strategy", "UI Design", "Prototyping", "Design Systems", "Usability Testing"].map((skill) => (
+                {["UX/UI Design", "Product Design", "Customer Experience", "Inteligencia Artificial", "Design Systems", "Dirección de equipos"].map((skill) => (
                   <div key={skill} className="border-t border-white/15 pt-3 text-sm text-slate-300">{skill}</div>
                 ))}
               </div>
@@ -247,13 +236,13 @@ export default function App() {
           </div>
 
           <div className="mt-24 border-t border-white/10 pt-12">
-            <p className="section-label text-[#91b6db]">Formación & experiencia</p>
+            <p className="section-label text-[#91b6db]">Experiencia profesional</p>
             <div className="mt-8">
               {[
-                ["2022 — Actualidad", "Senior Product Designer", "Norte Studio · Madrid"],
-                ["2020 — 2022", "UX/UI Designer", "Boreal Digital · Barcelona"],
-                ["2019 — 2020", "Máster en Diseño de Experiencia", "ELISAVA · Barcelona"],
-                ["2015 — 2019", "Grado en Diseño", "Universidad Complutense · Madrid"],
+                ["2023 — Actualidad", "Head Teacher & Director área UX/UI/IA", "Neoland"],
+                ["2021 — 2023", "Head of Product & Experience (UX/UI/CX)", "ICP"],
+                ["2019 — 2021", "Experience Design Specialist", "Accenture"],
+                ["2007 — 2019", "Dirección y diseño UX/UI", "Movsoft · Questionity · Pixeline · Concept Home"],
               ].map(([year, title, place]) => (
                 <div key={year} className="grid gap-2 border-b border-white/10 py-7 sm:grid-cols-[.8fr_1.2fr_1fr] sm:items-center">
                   <span className="text-xs uppercase tracking-wider text-slate-500">{year}</span>
@@ -263,6 +252,36 @@ export default function App() {
               ))}
             </div>
           </div>
+
+          <div className="mt-20 grid gap-14 border-t border-white/10 pt-12 lg:grid-cols-2 lg:gap-24">
+            <div>
+              <p className="section-label text-[#91b6db]">Formación especializada</p>
+              <div className="mt-7 space-y-6">
+                {[
+                  ["2024", "Máster en Inteligencia Artificial NoCode", "Udemy"],
+                  ["2024", "IA Generativa aplicada: de cero a experto", "Udemy"],
+                  ["2022", "Design System Specialist", "Figma.camp"],
+                  ["2020", "Customer Experience Management", "CEMD · ESIC"],
+                ].map(([year, title, school]) => (
+                  <div key={title} className="grid grid-cols-[3.5rem_1fr] gap-4 border-b border-white/10 pb-5">
+                    <span className="text-xs text-slate-500">{year}</span>
+                    <div><p className="font-medium">{title}</p><p className="mt-1 text-sm text-slate-400">{school}</p></div>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div>
+              <p className="section-label text-[#91b6db]">Herramientas & capacidades</p>
+              <p className="mt-7 text-lg leading-relaxed text-slate-300">
+                Figma, Sketch, Framer, Adobe XD e InVision. Desarrollo front-end, arquitectura de información, prototipado, investigación de usuarios y gestión de proyectos end-to-end.
+              </p>
+              <p className="mt-8 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">Experiencia con clientes</p>
+              <p className="mt-4 leading-relaxed text-slate-400">
+                El Corte Inglés, Heineken, Caja Rural Cajamar, Carrefour, PC Componentes, Iberdrola, BBVA, CaixaBank y Orange.
+              </p>
+              <p className="mt-8 text-sm text-slate-400">PMI Project Management Ready</p>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -270,10 +289,10 @@ export default function App() {
         <div className="mx-auto max-w-[1280px] px-5 sm:px-8 lg:px-12">
           <div className="mb-16 flex flex-col justify-between gap-6 sm:mb-24 sm:flex-row sm:items-end">
             <div>
-              <p className="section-label text-[#58789d]">02 — Proyectos seleccionados</p>
-              <h2 className="mt-5 text-5xl font-semibold tracking-[-0.055em] sm:text-7xl">Trabajo reciente.</h2>
+              <p className="section-label text-[#58789d]">02 — Áreas de impacto</p>
+              <h2 className="mt-5 text-5xl font-semibold tracking-[-0.055em] sm:text-7xl">Experiencia aplicada.</h2>
             </div>
-            <p className="max-w-xs text-sm leading-relaxed text-slate-500">Una selección de productos digitales creados desde la investigación hasta el detalle final.</p>
+            <p className="max-w-xs text-sm leading-relaxed text-slate-500">Tres dimensiones de mi trabajo: crear producto, escalar equipos y aplicar nuevas tecnologías al diseño.</p>
           </div>
           <div className="space-y-28 sm:space-y-36">
             {projects.map((project, index) => (
@@ -288,7 +307,7 @@ export default function App() {
                   </div>
                   <div className="mt-9 flex items-end gap-8 border-t border-slate-200 pt-7">
                     <div><p className="text-3xl font-semibold tracking-tight">{project.metric}</p><p className="mt-1 text-xs text-slate-400">{project.metricLabel}</p></div>
-                    <button className="ml-auto flex size-12 items-center justify-center rounded-full border border-slate-300 transition hover:bg-[#172238] hover:text-white" aria-label={`Ver caso de ${project.title}`}><ArrowUpRight className="size-5" /></button>
+                    <a href="https://oscarorosauxui.figma.site" target="_blank" rel="noreferrer" className="ml-auto flex size-12 items-center justify-center rounded-full border border-slate-300 transition hover:bg-[#172238] hover:text-white" aria-label={`Ver portfolio: ${project.title}`}><ArrowUpRight className="size-5" /></a>
                   </div>
                 </div>
               </article>
@@ -322,9 +341,10 @@ export default function App() {
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-[0.15em] text-[#58789d]">También puedes encontrarme en</p>
                   <div className="mt-6 space-y-4">
-                    <a className="contact-link" href="mailto:hola@marinagarcia.design">hola@marinagarcia.design <ArrowUpRight /></a>
-                    <a className="contact-link" href="#">LinkedIn <ArrowUpRight /></a>
-                    <a className="contact-link" href="#">Behance <ArrowUpRight /></a>
+                    <a className="contact-link" href="mailto:oscar.orosa@gmail.com">oscar.orosa@gmail.com <ArrowUpRight /></a>
+                    <a className="contact-link" href="tel:+34666207816">666 207 816 <ArrowUpRight /></a>
+                    <a className="contact-link" href="https://www.linkedin.com/in/oscar-orosa/" target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight /></a>
+                    <a className="contact-link" href="https://oscarorosauxui.figma.site" target="_blank" rel="noreferrer">Portfolio completo <ArrowUpRight /></a>
                   </div>
                 </div>
                 <div className="mt-16 border-t border-[#9eb6ce] pt-6 text-sm text-slate-600">
@@ -334,7 +354,7 @@ export default function App() {
               </div>
             </div>
             <footer className="mt-24 flex flex-col gap-3 border-t border-[#b2c7dc] pt-6 text-xs text-slate-500 sm:flex-row sm:justify-between">
-              <p>© 2025 Marina García. Diseñado con intención.</p>
+              <p>© 2025 Óscar Orosa. Diseñado con intención.</p>
               <a href="#inicio" className="flex items-center gap-2 hover:text-slate-900">Volver arriba <span aria-hidden="true">↑</span></a>
             </footer>
           </div>
