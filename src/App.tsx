@@ -26,6 +26,19 @@ const ArrowDown = () => (
   </svg>
 );
 
+const DownloadIcon = () => (
+  <svg
+    aria-hidden="true"
+    className="size-4"
+    fill="none"
+    viewBox="0 0 24 24"
+    stroke="currentColor"
+    strokeWidth="1.8"
+  >
+    <path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
+
 const projects = [
   {
     number: "01",
@@ -152,9 +165,18 @@ export default function App() {
             <a className="transition-colors hover:text-slate-950" href="#proyectos">Proyectos</a>
             <a className="transition-colors hover:text-slate-950" href="#contacto">Contacto</a>
           </div>
-          <a href="#contacto" className="hidden items-center gap-2 rounded-full bg-[#18243a] px-4 py-2 text-xs font-medium text-white transition hover:bg-[#2a3b57] md:flex">
-            Hablemos <ArrowUpRight />
-          </a>
+          <div className="hidden items-center gap-2 md:flex">
+            <a
+              href="/Oscar-Orosa-CV.pdf"
+              download="Oscar-Orosa-CV.pdf"
+              className="flex items-center gap-2 rounded-full border border-slate-300 bg-white/50 px-4 py-2 text-xs font-medium text-[#18243a] transition hover:border-slate-400 hover:bg-white"
+            >
+              Descargar mi CV <DownloadIcon />
+            </a>
+            <a href="#contacto" className="flex items-center gap-2 rounded-full bg-[#18243a] px-4 py-2 text-xs font-medium text-white transition hover:bg-[#2a3b57]">
+              Hablemos <ArrowUpRight />
+            </a>
+          </div>
           <button
             aria-label="Abrir menú"
             aria-expanded={menuOpen}
@@ -170,6 +192,14 @@ export default function App() {
             {["Sobre mí", "Proyectos", "Contacto"].map((item) => (
               <a key={item} onClick={() => setMenuOpen(false)} className="block border-b border-slate-200 py-3 text-sm" href={`#${item === "Sobre mí" ? "sobre-mi" : item.toLowerCase()}`}>{item}</a>
             ))}
+            <a
+              href="/Oscar-Orosa-CV.pdf"
+              download="Oscar-Orosa-CV.pdf"
+              onClick={() => setMenuOpen(false)}
+              className="mt-5 flex items-center justify-center gap-2 rounded-full bg-[#18243a] px-5 py-3 text-sm font-medium text-white transition hover:bg-[#2a3b57]"
+            >
+              Descargar mi CV <DownloadIcon />
+            </a>
           </div>
         )}
       </nav>
